@@ -10,6 +10,8 @@ import org.hibernate.cfg.Configuration;
 
 public class FactoryConfiguration {
     private static FactoryConfiguration factoryConfiguration;
+
+//    Thread self - thread dekema use karata awlak wen na
     private SessionFactory sessionFactory;
 
     //can not new factoryconfiguration() - outside from class
